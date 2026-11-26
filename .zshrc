@@ -43,6 +43,8 @@ eval "$(zoxide init zsh)"
 alias s='paru -S'
 alias f='fastfetch'
 
+alias foldersync='/home/nobloat/.config/i3/scripts/foldersync'
+
 
 
 
@@ -325,7 +327,7 @@ alias ss='paru -Ss'
 alias c='clear'
 alias cs='rm -f ~/.zsh_history
 fc -p'
-alias syu='sudo pacman -Syu'
+alias syu='paru -Syu'
 alias backup='~/dotfiles/backup.sh'
 export PATH="$HOME/.local/bin:$PATH"
 
